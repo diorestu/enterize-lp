@@ -1,0 +1,10 @@
+    <script src="{{ asset('assets/vendors/bootstrap/bootstrap.bundle.min.js') }}"></script>
+    <script src="{{ asset('assets/vendors/gsap/gsap.min.js') }}"></script>
+    <script src="{{ asset('assets/vendors/imagesloaded/imagesloaded.pkgd.min.js') }}"></script>
+    <script src="{{ asset('assets/vendors/isotope/isotope.pkgd.min.js') }}"></script>
+    <script src="{{ asset('assets/vendors/glightbox/glightbox.min.js') }}"></script>
+    <script src="{{ asset('assets/vendors/swiper/swiper-bundle.min.js') }}"></script>
+    <script src="{{ asset('assets/vendors/aos/aos.js') }}"></script>
+    <script src="{{ asset('assets/vendors/purecounter/purecounter.js') }}"></script>
+    <script src="{{ asset('assets/js/custom.js') }}"></script>
+    <script src="{{ asset('assets/js/send_email.html') }}"></script>
